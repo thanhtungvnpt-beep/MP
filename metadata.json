@@ -1,0 +1,6 @@
+{
+  "name": "OOS / ETMS PRO — Vendor Workforce Management",
+  "description": "Hệ thống quản trị biến động nhân lực, kế hoạch và xác nhận theo tuần cho 7 Vendor sản xuất.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
